@@ -17,7 +17,7 @@ def product_of_three_by_commonness(numbers, reverse=False):
     return product
 
 
-with open("day_1_input.md", "r") as file:
+with open("day_1_input.md", "r") as file: #prefix 'new_' on day_2_input.md for the rearranged input
     numbers = [int(number) for number in file.read().split()]
 
 print(product_of_three_by_commonness(numbers, reverse=True), product_of_three_by_commonness(numbers))
