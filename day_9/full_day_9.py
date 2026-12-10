@@ -1,4 +1,3 @@
-
 from day_9_data import shapes, opposites, directions, print_times
 
 
